@@ -16,3 +16,7 @@ Created a professional invoice tracking workbook to demonstrate data entry, vali
 *   `Raw Data` tab: The original unformatted data.
 *   `Cleaned Data` tab: The standardized records and summary metrics.
 *   `Lookup Table` tab: Reference data used for the VLOOKUP function.
+## 📸 Project 01 Preview
+
+**Cleaned Data & Summary:**
+![Cleaned Data](./01-invoice-register/cleaned-data.png)
